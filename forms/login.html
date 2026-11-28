@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login - Rental Mobil Kay</title>
+    
+    <link rel="stylesheet" href="../assets/css/style.css" />
+    
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="header">
+      <h1>KAYYAZQI AUTO RENTALS</h1>
+      <p class="slogan">
+        Sewa mobil terfavorit, harga terbaik, dan terpercaya hanya di Kayyazqi
+        Auto Rentals!
+      </p>
+    </div>
+    <div class="container">
+      <div class="form-box">
+        <h2>LOGIN</h2>
+        <form action="login.php" method="post">
+          <div class="input-group">
+            <label for="username">Username: user:qwerty/admin:admin</label>
+            <input type="text" id="username" name="username" required />
+          </div>
+          <div class="input-group">
+            <label for="password">Password: user:qwerty/admin:admin</label>
+            <input type="password" id="password" name="password" required />
+          </div>
+          <div class="input-group">
+            <label for="role">Role</label>
+            <select id="role" name="role" required>
+              <option value="user">User</option>
+              <option value="admin">Admin</option>
+            </select>
+          </div>
+          <button type="submit" class="btn">Login</button>
+        </form>
+        <p class="redirect">
+          Don't have an account? <a href="register.html">Register</a>
+        </p>
+      </div>
+    </div>
+  </body>
+</html>

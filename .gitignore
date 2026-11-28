@@ -1,0 +1,43 @@
+
+# Environment and local secrets
+.env
+.env.*
+!.env.example
+
+# Database exports and local databases
+*.sql
+*.sql.gz
+*.sqlite
+*.db
+
+# Allow safe database structure and migration scripts
+!database/
+!database/schema.sql
+!database/migrate_existing.sql
+
+# Backup files
+*.bak
+*.old
+*.orig
+*.backup
+
+# Customer documents and user uploads
+assets/img/uploads/*
+!assets/img/uploads/.gitkeep
+
+uploads/*
+!uploads/.gitkeep
+
+uploads/cars/*
+!uploads/cars/.gitkeep
+
+# Logs and cache
+*.log
+/cache/
+/tmp/
+
+# OS and editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

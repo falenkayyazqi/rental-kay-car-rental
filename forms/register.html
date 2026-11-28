@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register - Rental Mobil Kay</title>
+    
+    <link rel="stylesheet" href="../assets/css/style.css">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@700&display=swap" rel="stylesheet">
+    
+    <script src="../assets/js/register.js" defer></script>
+</head>
+<body>
+    <div class="header">
+        <h1>KAYYAZQI AUTO RENTALS</h1>
+        <p class="slogan">Sewa mobil terfavorit, harga terbaik, dan terpercaya hanya di Kayyazqi Auto Rentals!</p>
+    </div>
+    <div class="container">
+        <div class="form-box">
+            <h2>REGISTER</h2>
+            
+            <div id="notification" class="notification"></div>
+            <form action="register.php" method="post">
+                
+                <div id="section1">
+                    <div class="input-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="username">Username</label>
+                        <input type="text" id="username" name="username" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="password">Password</label>
+                        <input type="password" id="password" name="password" required>
+                    </div>
+                    <button type="button" class="btn" onclick="showNextSection()">Next</button>
+                </div>
+                
+                <div id="section2" style="display:none">
+                    <div class="input-group">
+                        <label for="fullname">Full Name</label>
+                        <input type="text" id="fullname" name="fullname" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="address">Address</label>
+                        <textarea id="address" name="address" required></textarea>
+                    </div>
+                    <div class="input-group">
+                        <label for="phone_number">Phone Number</label>
+                        <input type="text" id="phone_number" name="phone_number" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="date_of_birth">Date of Birth</label>
+                        <input type="date" id="date_of_birth" name="date_of_birth" required>
+                    </div>
+                    <button type="button" class="btn" onclick="showPreviousSection()">Previous</button>
+                    <button type="submit" class="btn">Submit</button>
+                </div>
+            </form>
+            <p class="redirect">Already have an account? <a href="login.html">Login</a></p>
+        </div>
+    </div>
+</body>
+</html>

@@ -27,7 +27,8 @@ assets/img/uploads/*
 
 uploads/*
 !uploads/.gitkeep
-
+!uploads/.htaccess
+!uploads/cars/
 uploads/cars/*
 !uploads/cars/.gitkeep
 

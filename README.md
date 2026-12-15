@@ -73,13 +73,21 @@ Aplikasi menggunakan empat tabel utama:
 
 | Tabel              | Fungsi                                  |
 | ------------------ | --------------------------------------- |
-| `users`            | Menyimpan data akun administrator       |
-| `users`            | Menyimpan data akun pelanggan           |
+| `users`            | Menyimpan akun admin dan pelanggan (dibedakan kolom `role`) |
 | `cars`             | Menyimpan informasi kendaraan           |
 | `bookings`         | Menyimpan data pemesanan                |
 | `contact_messages` | Menyimpan pesan dari pelanggan          |
 | `cars_legacy`      | Arsip data kendaraan dari struktur lama |
 | `orders_legacy`    | Arsip data pemesanan dari struktur lama |
+
+## Cara Menjalankan
+
+1. Salin folder project ke `htdocs` XAMPP dengan nama `rental_kay`, karena path aplikasi memakai `/rental_kay/`.
+2. Jalankan Apache dan MySQL dari XAMPP Control Panel.
+3. Impor `database/schema.sql` melalui phpMyAdmin. File ini membuat database `rental_mobil_kay`.
+4. Sesuaikan koneksi database jika perlu. Nilai bawaannya `127.0.0.1`, user `root`, tanpa password, dan bisa diubah lewat environment variable `DB_HOST`, `DB_USER`, `DB_PASS`, dan `DB_NAME`.
+5. Buka `http://localhost/rental_kay/setup_admin.php` untuk membuat akun admin pertama. Halaman ini hanya aktif selama belum ada akun admin.
+6. Buka `http://localhost/rental_kay/` lalu masuk menggunakan akun yang sudah dibuat.
 
 ## Keamanan
 

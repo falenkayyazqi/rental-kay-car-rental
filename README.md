@@ -109,7 +109,3 @@ Beberapa mekanisme yang diterapkan dalam aplikasi:
 - Pencegahan pemesanan bersamaan masih memerlukan pengamanan transaksi database tambahan untuk penggunaan produksi.
 
 Aplikasi ditujukan untuk kebutuhan pembelajaran dan demonstrasi proyek. Penggunaan pada lingkungan produksi memerlukan pengujian integrasi dan penguatan keamanan lebih lanjut.
-
-## Kredit
-
-- falenkayyazqi
